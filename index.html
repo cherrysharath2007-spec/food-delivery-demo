@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiteDash - Premium Food Delivery</title>
+    <meta name="description" content="Order the best food from top restaurants near you.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Bite<span>Dash</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+        </nav>
+        <div class="cart-icon" id="cart-btn">
+            Cart (<span id="cart-count">0</span>)
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Delicious Food, <br>Delivered To You</h1>
+                <p>Experience the finest cuisine from the best local restaurants, delivered hot and fresh to your doorstep.</p>
+                <div class="search-bar">
+                    <input type="text" placeholder="Enter your delivery address...">
+                    <button class="btn-primary">Find Food</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="abstract-food-shape"></div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section">
+            <h2>Popular Dishes</h2>
+            <div class="grid-container">
+                <div class="food-card">
+                    <div class="food-img img-burger"></div>
+                    <div class="food-info">
+                        <h3>Classic Cheeseburger</h3>
+                        <p>Juicy beef patty with melted cheese and fresh veggies.</p>
+                        <div class="price-action">
+                            <span class="price">$12.99</span>
+                            <button class="add-to-cart" data-id="1" data-name="Classic Cheeseburger" data-price="12.99">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="food-card">
+                    <div class="food-img img-pizza"></div>
+                    <div class="food-info">
+                        <h3>Margherita Pizza</h3>
+                        <p>Wood-fired crust, fresh tomatoes, mozzarella, and basil.</p>
+                        <div class="price-action">
+                            <span class="price">$15.50</span>
+                            <button class="add-to-cart" data-id="2" data-name="Margherita Pizza" data-price="15.50">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="food-card">
+                    <div class="food-img img-sushi"></div>
+                    <div class="food-info">
+                        <h3>Salmon Sushi Roll</h3>
+                        <p>Fresh salmon, avocado, and cucumber with spicy mayo.</p>
+                        <div class="price-action">
+                            <span class="price">$18.00</span>
+                            <button class="add-to-cart" data-id="3" data-name="Salmon Sushi Roll" data-price="18.00">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="food-card">
+                    <div class="food-img img-salad"></div>
+                    <div class="food-info">
+                        <h3>Quinoa Salad</h3>
+                        <p>Healthy mix of quinoa, cherry tomatoes, and feta cheese.</p>
+                        <div class="price-action">
+                            <span class="price">$10.99</span>
+                            <button class="add-to-cart" data-id="4" data-name="Quinoa Salad" data-price="10.99">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" id="close-cart">&times;</span>
+            <h2>Your Cart</h2>
+            <ul id="cart-items"></ul>
+            <div class="cart-total">
+                <strong>Total: $<span id="total-price">0.00</span></strong>
+            </div>
+            <button class="btn-primary checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
